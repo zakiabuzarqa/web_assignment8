@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- 
+        Student Name: Zaki Atef Abu Zarqa
+        University ID: 1320233109
+        Course: Web Development 1 - Week 8: JS Basics Assignment
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيقات أساسيات الجافاسكربت - زكي عاطف أبو زرقة</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            padding: 30px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid #10b981;
+        }
+        h1 {
+            color: #0f172a;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .card {
+            background-color: #f1f5f9;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .btn {
+            background-color: #10b981;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background-color: #059669;
+        }
+        #output {
+            margin-top: 20px;
+            background: #0f172a;
+            color: #38bdf8;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: monospace;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>تطبيقات أساسيات الجافاسكربت (Week 8)</h1>
+        <p>مرحباً بك! قم بفتح وحدة التحكم (Console) بالضغط على <strong>F12</strong> لمشاهدة النتائج التفصيلية، أو اضغط على الزر أدناه لتشغيل البرامج التحليلية.</p>
+
+        <div class="card">
+            <h3>المحتويات المطبقة في الملف:</h3>
+            <ul>
+                <li>الإعلان عن المتغيرات وأنواع البيانات أساسية وحديثة (`let`, `const`).</li>
+                <li>دوال حساب المعدلات وتصنيف التقديرات (`Functions` &amp; `Conditionals`).</li>
+                <li>التعامل مع المصفوفات والكائنات ومعالجة البيانات (`map`, `filter`, `reduce`).</li>
+            </ul>
+        </div>
+
+        <button class="btn" onclick="runAnalysis()">تشغيل تحليل البيانات</button>
+
+        <div id="output">اضغط على الزر لعرض مخرجات الجافاسكربت هنا...</div>
+    </div>
+
+    <!-- ربط ملف JavaScript الخارجي -->
+    <script src="script.js"></script>
+</body>
+</html>
